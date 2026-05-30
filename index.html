@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra App UI/UX Redesign — Personalised Brand Selection Case Study</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Detailed UX Case Study on redesigning the Myntra App. Introducing upfront brand personalization to reduce decision fatigue, improve onboarding, and boost conversion rates. Inspired by premium Behance showcases.">
+    <meta name="keywords" content="Myntra App, UI UX, Case Study, Redesign, Personalization, Brand Selection, Onboarding, Mobile UX, Product Design, Behance">
+    <meta name="author" content="UI/UX Designer">
+
+    <!-- Premium Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Animated Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand" style="display: flex; align-items: center; gap: 8px;">
+                <div style="background: linear-gradient(135deg, #FF3F6C, #FF6F47); padding: 5px 10px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; height: 34px; box-sizing: border-box; box-shadow: 0 4px 12px rgba(255, 63, 108, 0.3); margin-right: 2px;">
+                    <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height: 20px; width: auto; vertical-align: middle; filter: brightness(0) invert(1);">
+                </div>
+                <span class="logo-tag">UX REDESIGN</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#hero" class="active">Overview</a>
+                <a href="#research">Research</a>
+                <a href="#goals">Goals</a>
+                <a href="#ideate">Ideate</a>
+                <a href="#fidelities">Fidelities</a>
+                <a href="#comparison">Before/After</a>
+                <a href="#sandbox">Emulator</a>
+                <a href="#breakdown">Hi-Fi Analysis</a>
+                <a href="#heuristic">Heuristics</a>
+            </nav>
+            <a href="#sandbox" class="btn-cta-nav">Try Live Demo</a>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO HEADER -->
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge">UX CASE STUDY</span>
+                <h1 class="hero-title">
+                    REDESIGNING <br>
+                    <span class="gradient-text">MYNTRA APP</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Introducing upfront **Personalised Brand Selection -> Personalised Brand Feed -> Personalised Home** to let users curate their own custom fashion environment and stay updated seamlessly.
+                </p>
+                
+                <div class="hero-metadata">
+                    <div class="meta-item">
+                        <span class="meta-label">ROLE</span>
+                        <span class="meta-value">Lead Product Designer</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">DURATION</span>
+                        <span class="meta-value">2 Weeks (Concept Redesign)</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">FOCUS</span>
+                        <span class="meta-value">Onboarding & Feed Personalization</span>
+                    </div>
+                </div>
+
+                <div class="hero-ctas">
+                    <a href="#sandbox" class="btn-primary-glow">
+                        <i class="fa-solid fa-play"></i> Interact with Prototype
+                    </a>
+                    <a href="#research" class="btn-secondary">
+                        View Research <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-mockup-wrapper">
+                <div class="floating-phone-3d">
+                    <div class="phone-case-glass">
+                        <!-- Custom CSS mockup of personalized home screen inside hero -->
+                        <div class="sim-screen hero-sim-screen">
+                            <div class="sim-header">
+                                <div class="sim-status-bar">
+                                    <span>9:41</span>
+                                    <div class="sim-status-icons">
+                                        <i class="fas fa-wifi"></i>
+                                        <i class="fas fa-battery-full"></i>
+                                    </div>
+                                </div>
+                                <div class="sim-app-bar">
+                                    <div style="background: #ffffff; padding: 2px 5px; border-radius: 3px; display: inline-flex; align-items: center; height: 18px; box-shadow: 0 1px 4px rgba(0,0,0,0.2);">
+                                        <img src="assets/myntra_logo.svg" alt="Myntra Logo" class="myntra-logo" style="height: 12px; width: auto; vertical-align: middle;">
+                                    </div>
+                                    <div class="sim-app-icons">
+                                        <i class="fas fa-search"></i>
+                                        <i class="far fa-heart"></i>
+                                        <i class="fas fa-shopping-bag"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sim-scroll-content">
+                                <div class="sim-banner hero-sim-banner">
+                                    <div class="banner-gradient"></div>
+                                    <div class="banner-text">
+                                        <span class="tag-exclusive">CURATED FOR YOU</span>
+                                        <h2>UP TO 50% OFF</h2>
+                                        <p>YOUR FAVORITE BRANDS INDEED</p>
+                                    </div>
+                                </div>
+                                <div class="sim-brands-bar">
+                                    <span class="brand-chip active">Nike</span>
+                                    <span class="brand-chip active">Zara</span>
+                                    <span class="brand-chip active">Adidas</span>
+                                </div>
+                                <div class="sim-grid-products">
+                                    <div class="sim-prod-card">
+                                        <div class="prod-img img-nike"></div>
+                                        <span class="brand-name">Nike</span>
+                                        <span class="prod-name">Air Max Classic</span>
+                                        <span class="prod-price">₹8,995</span>
+                                    </div>
+                                    <div class="sim-prod-card">
+                                        <div class="prod-img img-zara"></div>
+                                        <span class="brand-name">Zara</span>
+                                        <span class="prod-name">Oversized Trench</span>
+                                        <span class="prod-price">₹6,990</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: RESEARCH & GOOGLE FORM SURVEYS -->
+    <section id="research" class="research-section">
+        <div class="section-container">
+            <div class="section-title text-center">
+                <span class="section-tag">THE PROCESS & DISCOVERY</span>
+                <h2>Research & Survey Insights</h2>
+                <p class="section-desc">Gaining strategic insights through secondary market reviews, primary surveys (Google Forms), and personal experiences.</p>
+            </div>
+
+            <!-- Discovery Methodology Cards -->
+            <div class="research-methodology-grid">
+                <div class="methodology-card">
+                    <div class="method-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Secondary Research</h3>
+                    <p>
+                        Through e-commerce usability studies, we discovered that **over 70% of fashion shoppers** experience drop-offs due to catalog clutter. When platforms show generic listings, users scroll endlessly, resulting in high bounce rates and "analysis paralysis" where the customer abandons the cart due to choice overload.
+                    </p>
+                </div>
+                <div class="methodology-card">
+                    <div class="method-icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Primary Research</h3>
+                    <p>
+                        We launched a **Google Form Survey** gathering responses from **100+ active online shoppers** regarding personalization. The results showed a significant, statistically backed demand for tailored brand feeds that prioritize time efficiency and relevant product listings.
+                    </p>
+                </div>
+                <div class="methodology-card">
+                    <div class="method-icon"><i class="fa-solid fa-user-check"></i></div>
+                    <h3>Personal Experience</h3>
+                    <p>
+                        As daily users of fashion platforms, we experienced firsthand the friction of manual filtering. Every session required resetting preferences for Men, Brand, and Sizes. Introducing upfront onboarding choice blocks resolves this friction, creating a seamless, persistent environment.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Survey Graphs Grid (Directly mirroring Google Forms survey results) -->
+            <div class="survey-charts-container">
+                <h3 class="charts-title">Survey Results Justification (100+ Responses)</h3>
+                
+                <div class="charts-grid">
+                    <!-- Chart 1 -->
+                    <div class="chart-card">
+                        <h4>Q8. Do you think a personalized home page would save your shopping time?</h4>
+                        <div class="chart-content-wrapper">
+                            <div class="pie-chart chart-time"></div>
+                            <div class="chart-legend">
+                                <div><span class="legend-dot color-cyan"></span> 47.0% Maybe</div>
+                                <div><span class="legend-dot color-magenta"></span> 24.0% No</div>
+                                <div><span class="legend-dot color-green"></span> 18.0% Yes</div>
+                                <div><span class="legend-dot color-blue"></span> 11.0% Strongly Agree</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chart 2 -->
+                    <div class="chart-card">
+                        <h4>Q7. If Myntra personalized the home page based on your selected brands, how likely would you be to use it?</h4>
+                        <div class="chart-content-wrapper">
+                            <div class="pie-chart chart-likelihood"></div>
+                            <div class="chart-legend">
+                                <div><span class="legend-dot color-cyan"></span> 78.2% Yes / Likely</div>
+                                <div><span class="legend-dot color-magenta"></span> 10.9% Maybe / Neutral</div>
+                                <div><span class="legend-dot color-blue"></span> 10.9% No / Unlikely</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chart 3 -->
+                    <div class="chart-card">
+                        <h4>Q9. Would personalized brand recommendations increase your chances of purchasing products?</h4>
+                        <div class="chart-content-wrapper">
+                            <div class="pie-chart chart-purchase"></div>
+                            <div class="chart-legend">
+                                <div><span class="legend-dot color-cyan"></span> 51.0% Maybe</div>
+                                <div><span class="legend-dot color-magenta"></span> 20.0% Yes</div>
+                                <div><span class="legend-dot color-green"></span> 18.0% No</div>
+                                <div><span class="legend-dot color-blue"></span> 11.0% Strongly Agree</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chart 4 -->
+                    <div class="chart-card">
+                        <h4>Q10. Overall, how satisfied would you be with a customized brand experience?</h4>
+                        <div class="chart-content-wrapper">
+                            <div class="pie-chart chart-satisfaction"></div>
+                            <div class="chart-legend">
+                                <div><span class="legend-dot color-cyan"></span> 46.0% Maybe</div>
+                                <div><span class="legend-dot color-magenta"></span> 23.0% No</div>
+                                <div><span class="legend-dot color-green"></span> 20.0% Yes</div>
+                                <div><span class="legend-dot color-blue"></span> 11.0% Strongly Agree</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: GOALS -->
+    <section id="goals" class="goals-section">
+        <div class="section-container">
+            <div class="section-title text-center">
+                <span class="section-tag">PROJECT OBJECTIVES</span>
+                <h2>Strategic Product Goals</h2>
+                <p class="section-desc">Solving user friction while creating business impact through upfront curation.</p>
+            </div>
+
+            <div class="goals-grid">
+                <!-- Goal 1 -->
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fa-solid fa-battery-half"></i>
+                    </div>
+                    <h3>1. Reduce Decision Fatigue</h3>
+                    <p>
+                        Myntra offers thousands of brands, making the standard home page overwhelming. Upfront personalization filters out irrelevant noise, allowing shoppers to discover their preferred styles immediately.
+                    </p>
+                    <div class="goal-tag">Cognitive UX</div>
+                </div>
+
+                <!-- Goal 2 -->
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3>2. Boost Conversion Rates</h3>
+                    <p>
+                        When shoppers immediately see brands they love (e.g., Nike, Zara, H&M) highlighted on the home feed, cognitive friction decreases, driving higher click-through rates, interactions, and immediate checkout conversion.
+                    </p>
+                    <div class="goal-tag">Conversion (CRO)</div>
+                </div>
+
+                <!-- Goal 3 -->
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fa-solid fa-user-plus"></i>
+                    </div>
+                    <h3>3. Streamlined Onboarding</h3>
+                    <p>
+                        Resolves the "cold-start" problem where a new user's homepage is blank or entirely generic. Gathering initial preferences right after registration builds a rich personalized environment instantly.
+                    </p>
+                    <div class="goal-tag">User Acquisition</div>
+                </div>
+
+                <!-- Goal 4 -->
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fa-solid fa-arrows-split-up-and-left"></i>
+                    </div>
+                    <h3>4. Differentiate the Feed</h3>
+                    <p>
+                        Compares the Original Generic Feed vs. the Introduced Personalised Feed. Moving from static advertising grids to dynamic, highly customized fashion feeds separates the redesigned experience.
+                    </p>
+                    <div class="goal-tag">UI Innovation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: IDEATION & DISCOVERY (Persona, FigJam, IA) -->
+    <section id="ideate" class="research-section">
+        <div class="section-container">
+            <div class="section-title text-center">
+                <span class="section-tag">03 / Ideation Stage</span>
+                <h2>Ideation & Discovery</h2>
+                <p class="section-desc">Structuring our creative workspace. From target persona mappings and FigJam brainstorming boards to an interactive digital recreation of the Information Architecture.</p>
+            </div>
+
+            <!-- Figma style User Persona Card -->
+            <div class="persona-frame">
+                <div class="figma-frame-header">
+                    <span style="font-weight: 700; color: #fff;"><i class="fa-regular fa-square" style="color:var(--color-primary); margin-right:6px;"></i> User Persona Frame</span>
+                    <span class="figma-badge">Figma :: Target-Audience</span>
+                </div>
+                <div class="persona-grid">
+                    <div class="persona-avatar-box">
+                        <div class="persona-avatar">A</div>
+                        <h3>Aditi Sharma, 24</h3>
+                        <p style="color:var(--text-muted); font-size:12px; margin-bottom:16px;">Fashion Enthusiast & Analyst</p>
+                        <div class="persona-bio-item"><strong>Age:</strong> 24 Years Old</div>
+                        <div class="persona-bio-item"><strong>Occupation:</strong> Financial Analyst</div>
+                        <div class="persona-bio-item"><strong>Location:</strong> Mumbai, India</div>
+                        <div class="persona-bio-item"><strong>Shop Rate:</strong> 3-5 Times a Month</div>
+                    </div>
+                    <div class="persona-content-col">
+                        <div class="persona-block">
+                            <h4>Core Shopper Behavior</h4>
+                            <p>Aditi is a busy working professional in Mumbai. She loves keeping up with premium fashion brands (Nike, Zara, H&M) but has limited time to filter through thousands of items every week. She prefers structured curation over endless scrolling.</p>
+                        </div>
+                        <div class="persona-block">
+                            <h4>UX Frustrations</h4>
+                            <ul>
+                                <li>Homepage is cluttered with irrelevant deals, leading to severe decision fatigue.</li>
+                                <li>Has to manually search and apply brand filters in every shopping session.</li>
+                                <li>No direct way to track style updates from her exact favorite brands.</li>
+                            </ul>
+                        </div>
+                        <div class="persona-block">
+                            <h4>Redesign Design Expectations</h4>
+                            <ul>
+                                <li>An upfront onboarding gate to select preferred brands and shape the layout catalog.</li>
+                                <li>A custom brand feed showing only selected collections, deals, and collections.</li>
+                                <li>Seamless, persistent home environment that remembers her selections.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FigJam Brainstorming Board with styled Post-its -->
+            <div class="sticky-board">
+                <div class="sticky-board-header">
+                    <h3 style="color:#ffffff;"><i class="fa-regular fa-lightbulb" style="color: var(--color-secondary)"></i> FigJam Brainstorming Board</h3>
+                    <span style="font-size:11px; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.1em;">Board :: Idea Generation</span>
+                </div>
+                
+                <div class="sticky-notes-grid">
+                    <div class="sticky-note">
+                        <div class="sticky-text">User Pain Point: Shoppers spend 5+ minutes just applying filters every visit. Let's fix filter friction!</div>
+                        <div class="sticky-footer">
+                            <span>#UXFriction</span>
+                            <span>Aditi</span>
+                        </div>
+                    </div>
+                    <div class="sticky-note note-orange">
+                        <div class="sticky-text">Core Idea: Ask brand preferences upfront on onboarding to shape the feed persistently.</div>
+                        <div class="sticky-footer">
+                            <span>#Onboarding</span>
+                            <span>Idea</span>
+                        </div>
+                    </div>
+                    <div class="sticky-note note-green">
+                        <div class="sticky-text">Feature: Introduce a Brand-wise Feed Page showing only chosen brand items.</div>
+                        <div class="sticky-footer">
+                            <span>#Feed</span>
+                            <span>UX Design</span>
+                        </div>
+                    </div>
+                    <div class="sticky-note note-blue">
+                        <div class="sticky-text">Home Solution: Personalised home feed highlighting selected brands & custom deals.</div>
+                        <div class="sticky-footer">
+                            <span>#Curation</span>
+                            <span>Solution</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Digital Information Architecture Model -->
+            <div class="ia-section">
+                <h3>Digital Information Architecture Model</h3>
+                <p style="color: var(--text-muted); margin-bottom: 20px;">An interactive digital representation of the hand-drawn Information Architecture flowchart mapping all Myntra categories and structural links.</p>
+                
+                <div class="ia-scroll-container">
+                    <div class="ia-tree">
+                        <ul>
+                            <li>
+                                <a href="javascript:void(0);" class="ia-node node-root">Myntra Redesign IA</a>
+                                <ul>
+                                    <li>
+                                        <a href="javascript:void(0);" class="ia-node node-splash">Splash / Entry</a>
+                                        <ul>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">App Launch</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Campaign Banner</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf node-special">Personalised Page</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf node-special">Brand Selection</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0);" class="ia-node node-auth">Authentication</a>
+                                        <ul>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Login</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Sign Up</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">OTP Verification</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0);" class="ia-node node-home">Home Feed</a>
+                                        <ul>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Search Bar</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Categories</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf node-special">Personalised Recs</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Deals of the Day</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0);" class="ia-node node-plp">Product Listing (PLP)</a>
+                                        <ul>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Sorting</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Brand Filter</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Price Filter</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0);" class="ia-node node-pdp">Product Details (PDP)</a>
+                                        <ul>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Reviews & Ratings</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf">Coupons & Offers</a></li>
+                                            <li><a href="javascript:void(0);" class="ia-leaf node-special">inTrend Alert</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: THE FIDELITIES CANVAS (Figma Mockup) -->
+    <section id="fidelities" class="goals-section">
+        <div class="section-container">
+            <div class="section-title text-center">
+                <span class="section-tag">04 / Fidelities Evolution</span>
+                <h2>Types of Fidelity</h2>
+                <p class="section-desc">Select Low, Mid, or High fidelities in the toolbar. Watch the layers listing, center grid wireframe, and properties panel update in real-time, exactly like Figma!</p>
+            </div>
+
+            <div class="figma-workspace">
+                <!-- Figma Top Toolbar -->
+                <div class="figma-toolbar">
+                    <div class="figma-tools">
+                        <span style="font-weight: 800; color: #fff; margin-right: 12px;"><i class="fa-brands fa-figma" style="color:#F24E1E; margin-right:6px;"></i> Figma Workspace</span>
+                        <div class="figma-tool-btn active"><i class="fa-solid fa-arrow-pointer"></i></div>
+                        <div class="figma-tool-btn"><i class="fa-regular fa-square"></i></div>
+                        <div class="figma-tool-btn"><i class="fa-solid fa-pen-nib"></i></div>
+                        <div class="figma-tool-btn"><i class="fa-solid fa-font"></i></div>
+                        <div class="figma-tool-btn"><i class="fa-regular fa-comment"></i></div>
+                    </div>
+                    
+                    <!-- Fidelity selectors inside Figma toolbar -->
+                    <div style="display:flex; gap:8px;">
+                        <button class="cta-button figma-fidelity-toggle" data-fidelity="lofi" style="background:#2c2c2c; border:1px solid #444; padding:6px 14px; font-size:11px; border-radius:4px; box-shadow:none;">Low Fidelity</button>
+                        <button class="cta-button figma-fidelity-toggle" data-fidelity="midfi" style="background:#2c2c2c; border:1px solid #444; padding:6px 14px; font-size:11px; border-radius:4px; box-shadow:none;">Mid Fidelity</button>
+                        <button class="cta-button figma-fidelity-toggle active-blue" data-fidelity="hifi" style="background:var(--color-primary); border:none; padding:6px 14px; font-size:11px; border-radius:4px;">High Fidelity</button>
+                    </div>
+
+                    <div class="figma-zoom">
+                        <span>100% Zoom</span>
+                        <i class="fa-solid fa-play" style="color: var(--text-muted); cursor:pointer;"></i>
+                    </div>
+                </div>
+
+                <!-- Figma Workspace Grid area -->
+                <div class="figma-editor-grid">
+                    
+                    <!-- Left bar: Layers list (Dynamic) -->
+                    <div class="figma-left-bar">
+                        <div class="sidebar-title">Layers Panel</div>
+                        <div class="layers-list" id="figmaLayersList">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Center: Interactive Grid Canvas -->
+                    <div class="figma-canvas">
+                        <div class="figma-artboards-layout" id="figmaArtboardsLayout">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Right bar: Properties Inspector (Dynamic) -->
+                    <div class="figma-right-bar" id="figmaPropertiesBar">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Descriptive annotation card below Figma canvas -->
+            <div class="fidelity-desc-card">
+                <h4 id="fidelityDescTitle" style="color:var(--color-primary); margin-bottom:8px;"><i class="fa-solid fa-mobile-screen"></i> High Fidelity Screen Breakdown</h4>
+                <p id="fidelityDescText" style="color:var(--text-muted); font-size:14px;">
+                    The completed visual mockup implemented in the redesign project. High-Fidelity UI elements include rich icons, matching brand styling, device caching animations, and integrated switcher bottom sheet. Made strictly inside a professional Figma design workspace.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: BEFORE & AFTER COMPARISON SLIDER -->
+    <section id="comparison" class="comparison-section">
+        <div class="section-container">
+            <div class="section-title text-center">
+                <span class="section-tag">VISUAL COMPARISON</span>
+                <h2>Original vs. Redesigned Feed</h2>
+                <p class="section-desc">Drag the slider horizontally to compare the Generic Home Page with the Personalized Feed.</p>
+            </div>
+
+            <!-- DRAGGABLE SLIDER CONTAINER -->
+            <div class="slider-wrapper">
+                <div class="before-after-container">
+                    
+                    <!-- Left: Original Home Page (Underlay) -->
+                    <div class="img-slide before-slide">
+                        <div class="slide-screen original-home-mock">
+                            <div class="mock-header">
+                                <div class="mock-status">
+                                    <span>9:41</span>
+                                    <div class="status-icons"><i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></div>
+                                </div>
+                                <div class="mock-bar">
+                                    <div style="background: transparent; display: inline-flex; align-items: center; justify-content: center; height: 18px; margin-bottom: 2px;">
+                                        <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height: 13px; width: auto; vertical-align: middle;">
+                                    </div>
+                                    <div class="mock-icons" style="color: #282C3F;"><i class="fas fa-search"></i> <i class="far fa-heart"></i> <i class="fas fa-shopping-bag"></i></div>
+                                </div>
+                            </div>
+                            <div class="mock-body">
+                                <div class="mock-nav-tabs">
+                                    <span class="active">Women</span> <span>Men</span> <span>Kids</span> <span>Home</span> <span>Beauty</span>
+                                </div>
+                                <div class="original-banner">
+                                    <span class="banner-small">END OF SEASON SALE</span>
+                                    <h3>50% - 80% OFF</h3>
+                                    <span class="banner-cta">SHOP NOW</span>
+                                </div>
+                                <div class="original-trending">
+                                    <h4>TRENDING NOW</h4>
+                                    <div class="trending-scroll">
+                                        <div class="trending-item"><div class="trend-placeholder"></div><span>Dresses</span></div>
+                                        <div class="trending-item"><div class="trend-placeholder"></div><span>T-Shirts</span></div>
+                                        <div class="trending-item"><div class="trend-placeholder"></div><span>Footwear</span></div>
+                                    </div>
+                                </div>
+                                <div class="original-brands">
+                                    <h4>DEALS ON TOP BRANDS</h4>
+                                    <div class="brands-grid">
+                                        <div class="brand-deal-box"><span>Bestselling Brands</span></div>
+                                        <div class="brand-deal-box"><span>Premium Styles</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mock-footer-nav">
+                                <span class="active"><i class="fas fa-home"></i><br>Home</span>
+                                <span><i class="fas fa-th-large"></i><br>Category</span>
+                                <span><i class="fas fa-play-circle"></i><br>Studio</span>
+                                <span><i class="far fa-user"></i><br>Profile</span>
+                            </div>
+                        </div>
+                        <div class="slide-label label-left">GENERIC FEED (ORIGINAL)</div>
+                    </div>
+
+                    <!-- Right: Introduced Home Page (Overlay) -->
+                    <div class="img-slide after-slide">
+                        <div class="slide-screen personalized-home-mock">
+                            <div class="mock-header">
+                                <div class="mock-status">
+                                    <span>9:41</span>
+                                    <div class="status-icons"><i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></div>
+                                </div>
+                                <div class="mock-bar">
+                                    <div style="background: transparent; display: inline-flex; align-items: center; justify-content: center; height: 18px; margin-bottom: 2px;">
+                                        <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height: 13px; width: auto; vertical-align: middle;">
+                                    </div>
+                                    <div class="mock-icons" style="color: #282C3F;"><i class="fas fa-search"></i> <i class="far fa-heart"></i> <i class="fas fa-shopping-bag"></i></div>
+                                </div>
+                            </div>
+                            <div class="mock-body">
+                                <div class="mock-nav-tabs">
+                                    <span class="active">Women</span> <span>Men</span> <span>Kids</span> <span>Home</span> <span>Beauty</span>
+                                </div>
+                                
+                                <!-- introduced personal feature card -->
+                                <div class="personalized-intro-card">
+                                    <div class="card-glow-overlay"></div>
+                                    <div class="intro-card-body">
+                                        <span class="intro-badge">NEW ON MYNTRA</span>
+                                        <h4>Tailored Feeds Just for You</h4>
+                                        <p>Choose your absolute favorite brands to customize your home banners, deals, and daily outfits.</p>
+                                        <a href="#sandbox" class="btn-intro-getstarted">Get Started <i class="fas fa-arrow-right"></i></a>
+                                    </div>
+                                </div>
+
+                                <div class="original-trending text-muted">
+                                    <h4>TRENDING IN YOUR BRANDS</h4>
+                                    <div class="trending-scroll">
+                                        <div class="trending-item"><div class="trend-placeholder pref-nike"></div><span>Nike Active</span></div>
+                                        <div class="trending-item"><div class="trend-placeholder pref-zara"></div><span>Zara Trench</span></div>
+                                        <div class="trending-item"><div class="trend-placeholder pref-hm"></div><span>H&M Basics</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mock-footer-nav">
+                                <span class="active"><i class="fas fa-home"></i><br>Home</span>
+                                <span><i class="fas fa-th-large"></i><br>Category</span>
+                                <span><i class="fas fa-play-circle"></i><br>Studio</span>
+                                <span><i class="far fa-user"></i><br>Profile</span>
+                            </div>
+                        </div>
+                        <div class="slide-label label-right">PERSONALIZED FEED (REDESIGNED)</div>
+                    </div>
+
+                    <!-- Slide Handle Bar -->
+                    <div class="slider-handle">
+                        <div class="handle-line"></div>
+                        <div class="handle-button">
+                            <i class="fa-solid fa-arrows-left-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: INTERACTIVE PHONE EMULATOR SANDBOX -->
+    <section id="sandbox" class="sandbox-section">
+        <div class="section-container">
+            <div class="section-title text-center">
+                <span class="section-tag">LIVE PROTOTYPE</span>
+                <h2>Interactive Mobile Sandbox</h2>
+                <p class="section-desc">Experience the full personalization flow. Pick up the virtual phone and tap to interact!</p>
+            </div>
+
+            <div class="sandbox-grid">
+                
+                <!-- Left: Device Emulator Controller & Insights -->
+                <div class="emulator-controls-card">
+                    <div class="control-box">
+                        <h3>Prototype Guide</h3>
+                        <p>This virtual iPhone runs a live simulator of our redesigned onboarding journey.</p>
+                    </div>
+                    
+                    <div class="active-stage-indicator">
+                        <span class="indicator-label">CURRENT SCREEN</span>
+                        <div class="stage-badge" id="current-screen-badge">Splash Screen</div>
+                    </div>
+
+                    <div class="stage-instructions">
+                        <h4>Instructions:</h4>
+                        <div class="instruction-step active" id="inst-splash">
+                            <span class="inst-num">1</span>
+                            <p>Wait for the animated splash loader to automatically transition to the secure login portal.</p>
+                        </div>
+                        <div class="instruction-step" id="inst-login">
+                            <span class="inst-num">2</span>
+                            <p>Tap the pre-filled fields or click the glowing <strong>"Login"</strong> button to proceed.</p>
+                        </div>
+                        <div class="instruction-step" id="inst-original">
+                            <span class="inst-num">3</span>
+                            <p>You are now on the Original Feed. Spot the new glowing <strong>"Tailored Feeds" card</strong> introducing personalization and click <strong>"Get Started"</strong>.</p>
+                        </div>
+                        <div class="instruction-step" id="inst-brands">
+                            <span class="inst-num">4</span>
+                            <p>Select **at least 3 brands** from the grid by clicking on them. Watch the outline glow, then tap the primary <strong>"Continue"</strong> button.</p>
+                        </div>
+                        <div class="instruction-step" id="inst-brandwise">
+                            <span class="inst-num">5</span>
+                            <p>Explore the custom catalog segmented by your preferred brands. Click **"Home"** in the bottom navigation bar to see your curated homepage!</p>
+                        </div>
+                        <div class="instruction-step" id="inst-personalhome">
+                            <span class="inst-num">6</span>
+                            <p>Your homepage is now completely personalized! View the customized banners, brand tags, and recommended items tailored just for you.</p>
+                        </div>
+                    </div>
+
+                    <!-- Reset Prototype Button -->
+                    <button class="btn-reset-prototype" id="reset-proto-btn">
+                        <i class="fas fa-rotate-left"></i> Reset Experience Flow
+                    </button>
+                </div>
+
+                <!-- Right: Interactive iPhone Frame -->
+                <div class="emulator-frame-wrapper">
+                    <div class="iphone-chassis">
+                        <!-- Dynamic Screen -->
+                        <div class="iphone-screen" id="emulator-screen">
+                            
+                            <div class="sandbox-screen active" id="screen-splash">
+                                <div class="splash-logo-animated" style="background: #ffffff; box-shadow: 0 8px 24px rgba(255, 63, 108, 0.25); border-radius: 12px; width: 100px; height: 48px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px;">
+                                    <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height: 28px; width: auto; vertical-align: middle;">
+                                </div>
+                                <span class="splash-subtitle" style="margin-top: 4px; color: #FF3F6C; font-weight: 600;">Fashion. Your way.</span>
+                            </div>
+
+                            <!-- SCREEN 2: LOGIN -->
+                            <div class="sandbox-screen" id="screen-login">
+                                <div class="login-header">
+                                    <span class="login-heading">Login / Sign Up</span>
+                                    <p>Welcome to Myntra. Let's personalize your feed.</p>
+                                </div>
+                                <div class="login-form">
+                                    <div class="form-group">
+                                        <label>Phone Number</label>
+                                        <input type="text" value="+91 98765 43210" readonly>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Password</label>
+                                        <input type="password" value="••••••••" readonly>
+                                        <span class="forgot-pass">Forgot password?</span>
+                                    </div>
+                                    <button class="btn-sandbox-primary animate-pulse" id="login-submit-btn">Login</button>
+                                    
+                                    <div class="form-divider">
+                                        <span>or continue with</span>
+                                    </div>
+                                    
+                                    <div class="oauth-buttons">
+                                        <button class="btn-oauth-sandbox"><i class="fab fa-google"></i> Google</button>
+                                        <button class="btn-oauth-sandbox"><i class="fas fa-phone"></i> OTP</button>
+                                    </div>
+                                </div>
+                                <div class="login-footer">
+                                    New to Myntra? <span class="highlight">Create Account</span>
+                                </div>
+                            </div>
+
+                            <!-- SCREEN 3: ORIGINAL HOME PAGE -->
+                            <div class="sandbox-screen flex-column" id="screen-original-home">
+                                <!-- Status bar & Title bar -->
+                                <div class="app-top-nav">
+                                    <div class="sandbox-app-bar">
+                                        <div style="background: #ffffff; padding: 3px 6px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; height: 18px; box-sizing: border-box; box-shadow: 0 2px 5px rgba(0,0,0,0.15);">
+                                            <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height: 11px; width: auto; vertical-align: middle;">
+                                        </div>
+                                        <div class="app-bar-icons">
+                                            <i class="fas fa-search"></i>
+                                            <i class="far fa-heart"></i>
+                                            <i class="fas fa-shopping-bag"></i>
+                                        </div>
+                                    </div>
+                                    <div class="app-category-scroll">
+                                        <span class="active">Women</span> <span>Men</span> <span>Kids</span> <span>Home</span> <span>Beauty</span>
+                                    </div>
+                                </div>
+
+                                <!-- Body Content -->
+                                <div class="app-body-content" id="original-home-body">
+                                    
+                                    <!-- Personalization Onboarding Banner Card -->
+                                    <div class="introduced-feature-banner animate-glow-pulse" id="intro-cta-banner">
+                                        <div class="glow-box-bg"></div>
+                                        <div class="feature-banner-inner">
+                                            <span class="feat-badge">NEW ON MYNTRA</span>
+                                            <h4>Tailored Banners & Bestsellers</h4>
+                                            <p>Select your favorite brands upfront and get curated feeds, deals, and product segments.</p>
+                                            <button class="btn-get-started-intro" id="feature-get-started-btn">
+                                                Get Started <i class="fas fa-arrow-right"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Standard elements below -->
+                                    <div class="home-ad-banner">
+                                        <div class="banner-gradient-1"></div>
+                                        <div class="banner-details">
+                                            <span class="sale-badge">END OF SEASON SALE</span>
+                                            <h2>50% - 80% OFF</h2>
+                                            <span>Shop top trending styles</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="sandbox-trending-section">
+                                        <h4>TRENDING NOW</h4>
+                                        <div class="circle-categories">
+                                            <div class="circle-item"><div class="circle-pic pic-dress"></div><span>Dresses</span></div>
+                                            <div class="circle-item"><div class="circle-pic pic-tshirt"></div><span>T-Shirts</span></div>
+                                            <div class="circle-item"><div class="circle-pic pic-jeans"></div><span>Jeans</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Dynamic Bottom Navigation -->
+                                <div class="app-bottom-nav">
+                                    <button class="bottom-nav-item active"><i class="fas fa-home"></i><span>Home</span></button>
+                                    <button class="bottom-nav-item"><i class="fas fa-th-large"></i><span>Categories</span></button>
+                                    <button class="bottom-nav-item"><i class="fas fa-play-circle"></i><span>Studio</span></button>
+                                    <button class="bottom-nav-item"><i class="far fa-user"></i><span>Profile</span></button>
+                                </div>
+                            </div>
+
+                            <!-- SCREEN 4: BRAND SELECTION GRID -->
+                            <div class="sandbox-screen flex-column" id="screen-brand-selection">
+                                <div class="brand-sel-header">
+                                    <h3>Choose Brands You Love</h3>
+                                    <p>Select 3 or more brands to tailor your home feed experience.</p>
+                                </div>
+                                
+                                <div class="brand-selection-grid-container">
+                                    <div class="brand-select-grid">
+                                        <!-- Nike -->
+                                        <div class="brand-grid-card" data-brand="Nike">
+                                            <div class="brand-card-logo">Nike</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                        <!-- Zara -->
+                                        <div class="brand-grid-card" data-brand="Zara">
+                                            <div class="brand-card-logo">Zara</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                        <!-- H&M -->
+                                        <div class="brand-grid-card" data-brand="H&M">
+                                            <div class="brand-card-logo">H&M</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                        <!-- Puma -->
+                                        <div class="brand-grid-card" data-brand="Puma">
+                                            <div class="brand-card-logo">Puma</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                        <!-- Adidas -->
+                                        <div class="brand-grid-card" data-brand="Adidas">
+                                            <div class="brand-card-logo">Adidas</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                        <!-- Roadster -->
+                                        <div class="brand-grid-card" data-brand="Roadster">
+                                            <div class="brand-card-logo">Roadster</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                        <!-- Levi's -->
+                                        <div class="brand-grid-card" data-brand="Levi's">
+                                            <div class="brand-card-logo">Levi's</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                        <!-- Mango -->
+                                        <div class="brand-grid-card" data-brand="Mango">
+                                            <div class="brand-card-logo">Mango</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                        <!-- Jack & Jones -->
+                                        <div class="brand-grid-card" data-brand="Jack & Jones">
+                                            <div class="brand-card-logo">J&J</div>
+                                            <div class="card-select-check"><i class="fas fa-check"></i></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="brand-sel-footer">
+                                    <div class="brand-counter">Selected: <span id="brand-select-count">0</span> / 3</div>
+                                    <button class="btn-sandbox-primary disabled" id="brands-continue-btn" disabled>Continue</button>
+                                    <span class="skip-link" id="brands-skip-btn">Skip for now</span>
+                                </div>
+                            </div>
+
+                            <!-- SCREEN 5: BRAND WISE SEGMENT FEED -->
+                            <div class="sandbox-screen flex-column" id="screen-brand-wise">
+                                <div class="app-top-nav">
+                                    <div class="sandbox-app-bar justify-between">
+                                        <div class="app-back-btn" id="brandwise-back-btn"><i class="fas fa-arrow-left"></i> Brands</div>
+                                        <div class="app-bar-icons">
+                                            <i class="fas fa-search"></i>
+                                            <i class="fas fa-shopping-bag"></i>
+                                        </div>
+                                    </div>
+                                    <div class="app-category-scroll" id="brandwise-tabs">
+                                        <span class="active">All</span> <span>Men</span> <span>Women</span> <span>Kids</span> <span>Beauty</span>
+                                    </div>
+                                </div>
+
+                                <div class="app-body-content">
+                                    <div class="segment-title-container">
+                                        <h4>EXPLORE YOUR BRANDS</h4>
+                                        <p>Dynamic catalog curated specifically for your tastes.</p>
+                                    </div>
+                                    
+                                    <!-- Dynamic brand segmented feed -->
+                                    <div class="sandbox-grid-products scroll-padding" id="brandwise-products-container">
+                                        <!-- Products injected via JS depending on selected brands -->
+                                    </div>
+                                </div>
+
+                                <!-- Dynamic Bottom Navigation -->
+                                <div class="app-bottom-nav">
+                                    <button class="bottom-nav-item" id="brandwise-home-nav"><i class="fas fa-home"></i><span>Home</span></button>
+                                    <button class="bottom-nav-item active"><i class="fas fa-th-large"></i><span>Categories</span></button>
+                                    <button class="bottom-nav-item"><i class="fas fa-play-circle"></i><span>Studio</span></button>
+                                    <button class="bottom-nav-item"><i class="far fa-user"></i><span>Profile</span></button>
+                                </div>
+                            </div>
+
+                            <!-- SCREEN 6: PERSONALISED HOME PAGE -->
+                            <div class="sandbox-screen flex-column" id="screen-personalized-home">
+                                <div class="app-top-nav">
+                                    <div class="sandbox-app-bar">
+                                        <div style="background: #ffffff; padding: 3px 6px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; height: 18px; box-sizing: border-box; box-shadow: 0 2px 5px rgba(0,0,0,0.15);">
+                                            <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height: 11px; width: auto; vertical-align: middle;">
+                                        </div>
+                                        <div class="app-bar-icons">
+                                            <i class="fas fa-search"></i>
+                                            <i class="far fa-heart"></i>
+                                            <i class="fas fa-shopping-bag"></i>
+                                        </div>
+                                    </div>
+                                    <div class="app-category-scroll">
+                                        <span class="active">Women</span> <span>Men</span> <span>Kids</span> <span>Home</span> <span>Beauty</span>
+                                    </div>
+                                </div>
+
+                                <div class="app-body-content" id="personalized-home-body">
+                                    
+                                    <!-- Curator Banner: Updates dynamically -->
+                                    <div class="personalized-curator-banner">
+                                        <div class="banner-gradient-personalized"></div>
+                                        <div class="banner-details">
+                                            <span class="sale-badge-personal">PERSONALIZED OFFER</span>
+                                            <h2 id="personalized-banner-title">YOUR FAVORITE BRANDS</h2>
+                                            <p id="personalized-banner-subtitle">Exclusively curated collections with up to 40% OFF</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Segment horizontal scroll chips -->
+                                    <div class="personalized-pills-scroll" id="personalized-pills-list">
+                                        <!-- Brand filter chips loaded here -->
+                                    </div>
+
+                                    <!-- Personal products recommendations -->
+                                    <div class="sandbox-trending-section">
+                                        <h4>CURATED FOR YOU</h4>
+                                        <div class="sandbox-grid-products" id="personal-home-products">
+                                            <!-- Curated Products list loaded dynamically -->
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Dynamic Bottom Navigation -->
+                                <div class="app-bottom-nav">
+                                    <button class="bottom-nav-item active" id="personal-home-nav-btn"><i class="fas fa-home"></i><span>Home</span></button>
+                                    <button class="bottom-nav-item" id="personal-categories-nav-btn"><i class="fas fa-th-large"></i><span>Categories</span></button>
+                                    <button class="bottom-nav-item"><i class="fas fa-play-circle"></i><span>Studio</span></button>
+                                    <button class="bottom-nav-item"><i class="far fa-user"></i><span>Profile</span></button>
+                                </div>
+                            </div>
+                            
+                            <!-- END Sandbox screens -->
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: HIGH-FIDELITY SCREEN ANALYSIS -->
+    <section class="section" id="breakdown">
+        <div class="section-title text-center">
+            <span class="section-tag">06 / UI Design Anatomy</span>
+            <h2>High-Fidelity Screen Analysis</h2>
+            <p class="section-desc">A detailed structural decomposition of each redesigned UI screen, explaining visual features and accessibility choices.</p>
+        </div>
+        
+        <div class="breakdown-grid">
+            <!-- Screen 1: Splash & Login Breakdown -->
+            <div class="breakdown-row">
+                <div class="breakdown-visual">
+                    <div class="breakdown-screen-card">
+                        <div class="sim-screen" id="bd-screen-1" style="background:#FFFFFF; display:flex; flex-direction:column; justify-content:flex-start; height:100%; border-radius:0; box-sizing:border-box; overflow:hidden;">
+                            <!-- Tabs for case study analysis toggle -->
+                            <div class="bd-s1-tabs" style="display:flex; justify-content:space-around; background:#F5F5F6; padding:6px 0; border-bottom:1px solid #F0F0F0; flex-shrink:0;">
+                                <button class="bd-s1-tab active" id="bd-s1-btn-splash" style="border:none; background:none; font-size:7px; font-weight:700; color:#FF3F6C; cursor:pointer; font-family:var(--font-jakarta); outline:none;">SPLASH SCREEN</button>
+                                <button class="bd-s1-tab" id="bd-s1-btn-login" style="border:none; background:none; font-size:7px; font-weight:700; color:#7E818C; cursor:pointer; font-family:var(--font-jakarta); outline:none;">LOGIN PORTAL</button>
+                            </div>
+                            
+                            <!-- Splash State (Active) -->
+                            <div class="bd-splash-state" id="bd-s1-splash" style="display:flex; flex-direction:column; justify-content:space-between; flex:1; width:100%; box-sizing:border-box; padding:10px;">
+                                <div class="bd-status-bar">
+                                    <span>9:41</span>
+                                    <div class="bd-status-icons"><i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></div>
+                                </div>
+                                <div class="bd-splash-content" style="flex:1; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:10px 0;">
+                                    <div class="bd-logo-container pulse-animation" style="background:#ffffff; padding:6px 12px; border-radius:10px; display:flex; align-items:center; justify-content:center; width:90px; height:42px; box-shadow:0 6px 20px rgba(255,63,108,0.2); margin-bottom:10px; box-sizing:border-box; overflow:visible; flex-shrink:0;">
+                                        <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height:22px; width:auto; display:block; max-width:70px; object-fit:contain;">
+                                    </div>
+                                    <p class="bd-subtitle" style="font-size:7px; color:#FF3F6C; font-weight:600; margin-top:2px;">Fashion. Your way.</p>
+                                </div>
+                            </div>
+
+                            <!-- Login Form State (Hidden) -->
+                            <div class="bd-login-state" id="bd-s1-login" style="display:none; flex-direction:column; justify-content:space-between; flex:1; width:100%; box-sizing:border-box; padding:10px;">
+                                <div class="bd-status-bar">
+                                    <span>9:41</span>
+                                    <div class="bd-status-icons"><i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></div>
+                                </div>
+                                <div class="bd-login-content" style="flex:1; display:flex; flex-direction:column; justify-content:center; padding:12px 6px 0;">
+                                    <div style="background:transparent; padding:0; display:inline-flex; align-items:center; justify-content:center; height:18px; width:fit-content; margin-bottom:10px;">
+                                        <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height:14px; width:auto; vertical-align:middle;">
+                                    </div>
+                                    <h4 style="font-size:11px; font-weight:800; color:#282C3F; margin:0 0 2px;">Login / Sign Up</h4>
+                                    <p style="font-size:6px; color:#94969F; margin:0 0 10px;">Enter details to secure session.</p>
+                                    
+                                    <div class="bd-input-group" style="margin-bottom:8px;">
+                                        <label style="font-size:5.5px; color:#94969F; font-weight:600; display:block; margin-bottom:3px;">Mobile Number</label>
+                                        <div style="display:flex; align-items:center; border:1px solid #d4d5d9; background:#fff; border-radius:4px; height:22px; padding:0 6px;">
+                                            <span style="font-size:7px; color:#282C3F; font-weight:600; margin-right:6px;">+91</span>
+                                            <input type="text" value="98765 43210" style="background:transparent; border:none; color:#282C3F; font-size:7px; font-weight:600; outline:none; width:100%;" readonly>
+                                        </div>
+                                    </div>
+                                    <div class="bd-input-group" id="bd-otp-group" style="display:none; margin-bottom:8px;">
+                                        <label style="font-size:5.5px; color:#94969F; font-weight:600; display:block; margin-bottom:3px;">Enter 4-digit OTP</label>
+                                        <div style="display:flex; align-items:center; border:1px solid #FF3F6C; background:rgba(255,63,108,0.05); border-radius:4px; height:22px; padding:0 6px;">
+                                            <input type="text" value="4821" style="background:transparent; border:none; color:#282C3F; font-size:7px; font-weight:600; outline:none; width:100%; text-align:center; letter-spacing:4px;" readonly>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bd-login-footer" style="padding:10px 0; display:flex; flex-direction:column; gap:4px;">
+                                    <button class="bd-btn-primary" id="bd-s1-login-btn" style="width:100%;">Get OTP</button>
+                                    <button class="bd-btn-text" id="bd-s1-back-to-splash" style="width:100%; background:transparent; border:none; color:#7E818C; font-size:7px; font-weight:600; cursor:pointer; padding:2px;">Back</button>
+                                </div>
+                            </div>
+
+                            <!-- Success Cache State (Hidden) -->
+                            <div class="bd-success-state" id="bd-s1-success" style="display:none; flex-direction:column; justify-content:space-between; flex:1; width:100%; box-sizing:border-box; padding:10px;">
+                                <div class="bd-status-bar">
+                                    <span>9:41</span>
+                                    <div class="bd-status-icons"><i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></div>
+                                </div>
+                                <div class="bd-success-content" style="flex:1; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:0 10px;">
+                                    <div style="font-size:24px; color:#00E676; margin-bottom:8px;"><i class="fas fa-circle-check"></i></div>
+                                    <h4 style="font-size:11px; font-weight:800; color:#282C3F; margin:0 0 4px;">Session Secure!</h4>
+                                    <p style="font-size:6.5px; color:#94969F; margin:0 0 8px; line-height:1.2;">Tokens cached locally. Returning sessions will bypass login gates automatically.</p>
+                                    <span style="background:rgba(0,230,118,0.1); color:#00E676; border:1px solid rgba(0,230,118,0.3); font-size:5.5px; padding:2px 6px; border-radius:100px; font-weight:700;">Cached Authenticated</span>
+                                </div>
+                                <div class="bd-success-footer" style="padding:10px 0;">
+                                    <button class="bd-btn-primary" id="bd-s1-reset-btn" style="width:100%;">Reset Demo</button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="breakdown-desc">
+                    <h3>Onboarding Entry Gates</h3>
+                    <p>
+                        The <strong>Splash & Login Screens</strong> establish initial credentials caching rules. Rather than letting the user browse catalog assets blindly, the welcome flow guides them toward personalization choices while secure local settings cache authentication states.
+                    </p>
+                    
+                    <div class="breakdown-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-bullet">1</div>
+                            <div class="highlight-text">
+                                <h5>Secure Cached Sessions</h5>
+                                <p>Saves authentication tokens locally to minimize manual input for returning users.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-bullet">2</div>
+                            <div class="highlight-text">
+                                <h5>Automated Brand Transitions</h5>
+                                <p>Smoothly auto-redirects from loading branding assets to the credential gateway without requiring manual clicks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Screen 2: Baseline Feed & Invitation Modal -->
+            <div class="breakdown-row">
+                <div class="breakdown-visual">
+                    <div class="breakdown-screen-card">
+                        <div class="sim-screen" id="bd-screen-2" style="background:#F5F5F6; display:flex; flex-direction:column; height:100%; border-radius:0; padding:0; box-sizing:border-box;">
+                            <div class="bd-status-bar">
+                                <span>9:41</span>
+                                <div class="bd-status-icons"><i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></div>
+                            </div>
+                            
+                            <div class="bd-app-header" style="height:26px; background:#FFFFFF; border-bottom:1px solid #F0F0F0; display:flex; align-items:center; padding:0 8px; justify-content:space-between;">
+                                <div style="background: transparent; padding: 0; display: inline-flex; align-items: center; justify-content: center; height: 15px; box-sizing: border-box;">
+                                    <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height: 11px; width: auto; vertical-align: middle;">
+                                </div>
+                                <div style="flex:1; margin:0 6px; height:12px; background:#F5F5F6; border-radius:100px; display:flex; align-items:center; padding-left:6px; color:#94969F; font-size:5px;"><i class="fas fa-search" style="font-size:4.5px; margin-right:3px;"></i> Search brands...</div>
+                                <div style="color:#282C3F; font-size:8px;"><i class="far fa-bell"></i></div>
+                            </div>
+                            
+                            <div class="bd-feed-body" style="flex:1; padding:8px; display:flex; flex-direction:column; overflow:hidden;">
+                                <!-- Pulsing Invitation Banner -->
+                                <div class="bd-invite-banner" id="bd-s2-invite" style="background: linear-gradient(135deg, rgba(255, 63, 108, 0.04), rgba(255, 111, 71, 0.04)); border: 1px solid rgba(255, 63, 108, 0.25); border-radius: 6px; padding: 6px 8px; text-align: left; position: relative; overflow: hidden; cursor: pointer; margin-bottom: 8px;">
+                                    <span class="bd-invite-badge" style="font-size: 4px; background: linear-gradient(135deg, #FF3F6C, #FF6F47); color: #fff; padding: 1px 3px; border-radius: 2px; display: inline-block; font-weight: 700; letter-spacing: 0.3px;">NEW PERSONALIZED MODE</span>
+                                    <h5 style="font-size:8px; font-weight:800; color:#282C3F; margin:4px 0 2px;">Tailor Your Feed</h5>
+                                    <p style="font-size:5px; color:#7E818C; line-height:1.2; margin:0 0 5px;">Select favorite brands to filter generic clutter from your homepage.</p>
+                                    <button style="background:linear-gradient(135deg, #FF3F6C, #FF6F47); border:none; color:#fff; border-radius:3px; padding:2px 6px; font-size:4.8px; font-weight:700; cursor:pointer;">Redesign Feed <i class="fas fa-wand-magic-sparkles" style="font-size:4px; margin-left:1px;"></i></button>
+                                </div>
+                                
+                                <!-- Generic Grid (to represent noise/clutter) -->
+                                <span style="font-size: 6px; font-weight: 700; color: #282C3F; margin: 4px 0; display:block;">TRENDING NOW</span>
+                                <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">
+                                    <div style="background:#FFFFFF; border:1px solid #E2E5EC; height:48px; border-radius:4px; padding:4px; box-sizing:border-box;">
+                                        <div style="background:#F5F5F6; height:30px; border-radius:2px;"></div>
+                                        <span style="font-size:4.5px; color:#282C3F; display:block; margin-top:2px;">Winter Tops</span>
+                                    </div>
+                                    <div style="background:#FFFFFF; border:1px solid #E2E5EC; height:48px; border-radius:4px; padding:4px; box-sizing:border-box;">
+                                        <div style="background:#F5F5F6; height:30px; border-radius:2px;"></div>
+                                        <span style="font-size:4.5px; color:#282C3F; display:block; margin-top:2px;">Loose Fit Denims</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Sheet Modal (Hidden) -->
+                            <div class="bd-modal-sheet" id="bd-s2-modal" style="display:none; position:absolute; bottom:0; left:0; width:100%; background:#FFFFFF; border-top:1.5px solid #FF3F6C; border-radius:12px 12px 0 0; padding:10px; box-sizing:border-box; z-index:10; box-shadow:0 -10px 25px rgba(0,0,0,0.08);">
+                                <div style="width:25px; height:2px; background:#D4D5D9; border-radius:100px; margin:0 auto 8px;"></div>
+                                <div style="text-align:center;">
+                                    <div style="font-size:14px; color:#FF3F6C; margin-bottom:4px;"><i class="fas fa-wand-magic-sparkles"></i></div>
+                                    <h4 style="font-size:9.5px; font-weight:800; color:#282C3F; margin:0 0 2px;">Curated Brand Selection</h4>
+                                    <p style="font-size:6px; color:#94969F; margin:0 0 8px; line-height:1.2;">Redesigning the shopping feed lets you create a clean context filter:</p>
+                                    <ul style="text-align:left; list-style:none; padding:0; margin:0 0 10px; display:flex; flex-direction:column; gap:4px;">
+                                        <li style="font-size:6px; color:#282C3F; display:flex; align-items:center; gap:4px;"><i class="fas fa-check" style="color:#00E676; font-size:5px;"></i> Personalized Home Promo Banners</li>
+                                        <li style="font-size:6px; color:#282C3F; display:flex; align-items:center; gap:4px;"><i class="fas fa-check" style="color:#00E676; font-size:5px;"></i> Hide unwanted category/brand noise</li>
+                                        <li style="font-size:6px; color:#282C3F; display:flex; align-items:center; gap:4px;"><i class="fas fa-check" style="color:#00E676; font-size:5px;"></i> Dynamic one-tap catalog filters</li>
+                                    </ul>
+                                    <button class="bd-btn-primary" id="bd-s2-close-modal" style="width:100%;">Got It!</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="breakdown-desc">
+                    <h3>Baseline Feed & Tailored Invite</h3>
+                    <p>
+                        The primary bridge to user personalization. Tapping the <strong>glowing onboarding invitation card</strong> embedded inside the baseline home page opens the choice environment, introducing a clear benefit value loop that motivates users to proceed.
+                    </p>
+                    
+                    <div class="breakdown-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-bullet">1</div>
+                            <div class="highlight-text">
+                                <h5>Pulsating Invitation Banner</h5>
+                                <p>Employs an interactive glowing border animation to capture user attention on the standard homepage.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-bullet">2</div>
+                            <div class="highlight-text">
+                                <h5>Direct Curation Introduction</h5>
+                                <p>Briefly outlines the benefit of upfront brand selection, reducing user skepticism and drop-offs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Screen 3: Brand Selection Grid -->
+            <div class="breakdown-row">
+                <div class="breakdown-visual">
+                    <div class="breakdown-screen-card">
+                        <div class="sim-screen" id="bd-screen-3" style="background:#FFFFFF; display:flex; flex-direction:column; justify-content:space-between; height:100%; border-radius:0; box-sizing:border-box; padding:10px;">
+                            <div class="bd-status-bar" style="padding:0 0 4px 0;">
+                                <span>9:41</span>
+                                <div class="bd-status-icons"><i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></div>
+                            </div>
+                            
+                            <div style="text-align:center; margin-bottom:8px;">
+                                <h5 style="font-size:9px; font-weight:800; color:#282C3F; margin:0;">Your Favorite Brands</h5>
+                                <p style="font-size:6px; color:#94969F; margin:2px 0 6px;">Select at least 3 brands (<span id="bd-s3-count" style="color:var(--color-primary); font-weight:700;">0</span>/3)</p>
+                                <div style="height:3px; background:#F5F5F6; border-radius:100px; overflow:hidden;">
+                                    <div id="bd-s3-progress" style="height:100%; width:0%; background:linear-gradient(90deg, #FF3F6C, #FF6F47); transition:width 0.3s ease;"></div>
+                                </div>
+                            </div>
+                            
+                            <div style="display:grid; grid-template-columns:1fr 1fr; gap:5px; flex:1; overflow-y:auto; padding-bottom:8px;">
+                                <div class="bd-brand-tile" data-brand="Nike">
+                                    <span class="bd-brand-logo-txt">Nike</span>
+                                    <span class="bd-brand-check"><i class="fas fa-circle-check"></i></span>
+                                </div>
+                                <div class="bd-brand-tile" data-brand="Zara">
+                                    <span class="bd-brand-logo-txt">Zara</span>
+                                    <span class="bd-brand-check"><i class="fas fa-circle-check"></i></span>
+                                </div>
+                                <div class="bd-brand-tile" data-brand="H&M">
+                                    <span class="bd-brand-logo-txt">H&M</span>
+                                    <span class="bd-brand-check"><i class="fas fa-circle-check"></i></span>
+                                </div>
+                                <div class="bd-brand-tile" data-brand="Puma">
+                                    <span class="bd-brand-logo-txt">Puma</span>
+                                    <span class="bd-brand-check"><i class="fas fa-circle-check"></i></span>
+                                </div>
+                                <div class="bd-brand-tile" data-brand="Adidas">
+                                    <span class="bd-brand-logo-txt">Adidas</span>
+                                    <span class="bd-brand-check"><i class="fas fa-circle-check"></i></span>
+                                </div>
+                                <div class="bd-brand-tile" data-brand="Levis">
+                                    <span class="bd-brand-logo-txt">Levi's</span>
+                                    <span class="bd-brand-check"><i class="fas fa-circle-check"></i></span>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top:auto;">
+                                <button class="bd-btn-primary disabled" id="bd-s3-apply" style="width:100%;" disabled>Apply Selection</button>
+                            </div>
+                            
+                            <!-- Success Toast Notification overlay -->
+                            <div id="bd-s3-toast" style="display:none; position:absolute; top:40%; left:10%; right:10%; background:rgba(0,230,118,0.95); color:#fff; border-radius:8px; padding:8px 10px; font-size:7px; font-weight:700; text-align:center; box-shadow:0 8px 20px rgba(0,0,0,0.3); z-index:20; pointer-events:none;">
+                                <i class="fas fa-circle-check" style="margin-right:3px;"></i> Custom Feed Activated!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="breakdown-desc">
+                    <h3>Visual Brand Selection Grid</h3>
+                    <p>
+                        A clean selection catalog containing the most popular fashion houses. By selecting favorite brands, users establish a persistent shopping context, which directly shapes their product feeds and filters out noise.
+                    </p>
+                    
+                    <div class="breakdown-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-bullet">1</div>
+                            <div class="highlight-text">
+                                <h5>Visual Brand Recognition</h5>
+                                <p>Card components present recognizable brand logos rather than input strings, lowering cognitive recall friction.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-bullet">2</div>
+                            <div class="highlight-text">
+                                <h5>Interactive Selection Loop</h5>
+                                <p>Dynamic blue checkmarks and border outlines visually confirm selections, and a selector count tracks targets.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Screen 4: Switched personalized feed -->
+            <div class="breakdown-row">
+                <div class="breakdown-visual">
+                    <div class="breakdown-screen-card">
+                        <div class="sim-screen" id="bd-screen-4" style="background:#F5F5F6; display:flex; flex-direction:column; height:100%; border-radius:0; padding:0; box-sizing:border-box;">
+                            <div class="bd-status-bar">
+                                <span>9:41</span>
+                                <div class="bd-status-icons"><i class="fas fa-wifi"></i> <i class="fas fa-battery-full"></i></div>
+                            </div>
+                            
+                            <div class="bd-app-header" style="height:26px; background:#FFFFFF; border-bottom:1px solid #F0F0F0; display:flex; align-items:center; padding:0 8px; justify-content:space-between;">
+                                <div style="background: transparent; padding: 0; display: inline-flex; align-items: center; justify-content: center; height: 15px; box-sizing: border-box;">
+                                    <img src="assets/myntra_logo.svg" alt="Myntra Logo" style="height: 11px; width: auto; vertical-align: middle;">
+                                </div>
+                                <div style="flex:1; margin:0 6px; height:12px; background:#F5F5F6; border-radius:100px; display:flex; align-items:center; padding-left:6px; color:#94969F; font-size:5px;"><i class="fas fa-search" style="font-size:4.5px; margin-right:3px;"></i> Search curated feed...</div>
+                            </div>
+                            
+                            <!-- Filter Chips Row -->
+                            <div class="bd-chips-row" style="display:flex; gap:4px; padding:6px 8px; overflow-x:auto; border-bottom:1px solid #F0F0F0; background:#FFFFFF;">
+                                <span class="bd-chip active" data-filter="all">All</span>
+                                <span class="bd-chip" data-filter="nike">Nike</span>
+                                <span class="bd-chip" data-filter="zara">Zara</span>
+                                <span class="bd-chip" data-filter="hm">H&M</span>
+                            </div>
+                            
+                            <div class="bd-feed-scroll" style="flex:1; overflow-y:auto; padding:6px 8px; display:flex; flex-direction:column; gap:6px;">
+                                <!-- Curated Banner -->
+                                <div class="bd-curated-banner" style="background: linear-gradient(135deg, rgba(255, 63, 108, 0.08), rgba(255, 111, 71, 0.08)); border: 1px solid rgba(255, 63, 108, 0.25); border-radius: 4px; padding: 6px; display: flex; flex-direction: column; justify-content: center;">
+                                    <span style="font-size: 4px; font-weight: 800; color: #FF6F47; letter-spacing: 0.5px;">CURATED EXCLUSIVELY</span>
+                                    <h6 id="bd-s4-banner-title" style="font-size: 8px; font-weight: 900; color: #282C3F; margin: 2px 0 0; font-family:var(--font-outfit);">YOUR FAVORITES</h6>
+                                    <p style="font-size: 4px; color: #7E818C; margin: 2px 0 0;">Special 40% discount applied at checkout.</p>
+                                </div>
+                                
+                                <!-- Curated Products list -->
+                                <div id="bd-s4-products" style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">
+                                    <div class="bd-product-card" data-brand="nike">
+                                        <div class="bd-product-img" style="background: linear-gradient(135deg, #f0f2f5, #e6ebf4); height: 42px; border-radius:2px; position:relative; padding:2px;">
+                                            <span class="bd-brand-label" style="position:absolute; bottom:2px; left:2px; background:rgba(0,0,0,0.6); color:#fff; font-size:4px; font-weight:700; padding:1px 3px; border-radius:1px;">Nike</span>
+                                        </div>
+                                        <div style="display:flex; flex-direction:column; gap:1px; margin-top:2px;">
+                                            <h6 style="font-size:5px; font-weight:700; color:#282C3F; margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Air Max SC</h6>
+                                            <span class="bd-price" style="font-size:5px; font-weight:700; color:#FF3F6C;">₹5,995</span>
+                                        </div>
+                                    </div>
+                                    <div class="bd-product-card" data-brand="zara">
+                                        <div class="bd-product-img" style="background: linear-gradient(135deg, #FFF0F5, #FFE4E1); height: 42px; border-radius:2px; position:relative; padding:2px;">
+                                            <span class="bd-brand-label" style="position:absolute; bottom:2px; left:2px; background:rgba(0,0,0,0.6); color:#fff; font-size:4px; font-weight:700; padding:1px 3px; border-radius:1px;">Zara</span>
+                                        </div>
+                                        <div style="display:flex; flex-direction:column; gap:1px; margin-top:2px;">
+                                            <h6 style="font-size:5px; font-weight:700; color:#282C3F; margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Oversized Blazer</h6>
+                                            <span class="bd-price" style="font-size:5px; font-weight:700; color:#FF3F6C;">₹6,990</span>
+                                        </div>
+                                    </div>
+                                    <div class="bd-product-card" data-brand="hm">
+                                        <div class="bd-product-img" style="background: linear-gradient(135deg, #f5f5f6, #e3e4e6); height: 42px; border-radius:2px; position:relative; padding:2px;">
+                                            <span class="bd-brand-label" style="position:absolute; bottom:2px; left:2px; background:rgba(0,0,0,0.6); color:#fff; font-size:4px; font-weight:700; padding:1px 3px; border-radius:1px;">H&M</span>
+                                        </div>
+                                        <div style="display:flex; flex-direction:column; gap:1px; margin-top:2px;">
+                                            <h6 style="font-size:5px; font-weight:700; color:#282C3F; margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Loose Fit Hoodie</h6>
+                                            <span class="bd-price" style="font-size:5px; font-weight:700; color:#FF3F6C;">₹2,299</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="breakdown-desc">
+                    <h3>Curated Catalog & Personalized Home</h3>
+                    <p>
+                        Instant context customization. The user's home screen re-renders, replacing standard grids with targeted product feeds, customized promotions, and filter shortcuts displaying their exact selected brand names.
+                    </p>
+                    
+                    <div class="breakdown-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-bullet">1</div>
+                            <div class="highlight-text">
+                                <h5>Cohesive Banner Slogans</h5>
+                                <p>Promotions automatically highlight the user's selected brands (e.g. "NIKE & ZARA"), reinforcing system status.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-bullet">2</div>
+                            <div class="highlight-text">
+                                <h5>Persistent Filter Accelerator</h5>
+                                <p>Selected brands are pinned as navigation chips, allowing one-tap feed toggling without manual search setup.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: HEURISTIC EVALUATION -->
+    <section class="section" id="heuristic" style="background: linear-gradient(180deg, #FFF8FC 0%, #F7F0F5 100%); border: 1px solid rgba(255, 63, 108, 0.1); border-radius: 36px; padding: 60px 5%; margin-top: 80px;">
+        <div class="section-title text-center">
+            <span class="section-tag">08 / Heuristic Evaluation</span>
+            <h2>Evaluating the Original Myntra App</h2>
+            <p class="section-desc">A rigorous heuristic analysis of the <strong>existing Myntra mobile app</strong> using Jakob Nielsen's 10 Usability Heuristics. This evaluation highlights the core catalog clutter and filtering friction points that motivated our redesign.</p>
+        </div>
+
+        <!-- Heuristic Legend -->
+        <div class="heuristic-legend">
+            <div class="heuristic-legend-item">
+                <span class="severity-dot severity-critical"></span> Critical (Severity 4)
+            </div>
+            <div class="heuristic-legend-item">
+                <span class="severity-dot severity-major"></span> Major (Severity 3)
+            </div>
+            <div class="heuristic-legend-item">
+                <span class="severity-dot severity-minor"></span> Minor (Severity 2)
+            </div>
+            <div class="heuristic-legend-item">
+                <span class="severity-dot severity-cosmetic"></span> Cosmetic (Severity 1)
+            </div>
+        </div>
+
+        <!-- Heuristic Cards Grid -->
+        <div class="heuristic-grid">
+
+            <!-- H1: Visibility of System Status -->
+            <div class="heuristic-card heuristic-critical">
+                <div class="heuristic-card-header">
+                    <div class="heuristic-num">H1</div>
+                    <div class="heuristic-meta">
+                        <div class="heuristic-title">Visibility of System Status</div>
+                        <div class="heuristic-severity severity-badge-critical"><i class="fa-solid fa-circle-exclamation"></i> Critical — Severity 4</div>
+                    </div>
+                </div>
+                <div class="heuristic-body">
+                    <div class="heuristic-issue">
+                        <i class="fa-solid fa-triangle-exclamation" style="color:#ff6b6b;"></i>
+                        <div>
+                            <strong>Problem:</strong> The original Myntra home feed provides <em>zero visual indication</em> of user brand preferences or current catalog filtering states. Applied filters in search feeds are hidden inside sub-drawers, forcing users to recall if any rules are actively shaping the listings.
+                        </div>
+                    </div>
+                    <div class="heuristic-fix">
+                        <i class="fa-solid fa-circle-check" style="color:#51cf66;"></i>
+                        <div>
+                            <strong>Redesign Fix:</strong> Real-time selected brand counter during onboarding, persistent brand filter chips on the homepage, and dynamic banner headings showing the active curation context (e.g., "NIKE & ZARA").
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- H3: User Control & Freedom -->
+            <div class="heuristic-card heuristic-critical">
+                <div class="heuristic-card-header">
+                    <div class="heuristic-num">H3</div>
+                    <div class="heuristic-meta">
+                        <div class="heuristic-title">User Control &amp; Freedom</div>
+                        <div class="heuristic-severity severity-badge-critical"><i class="fa-solid fa-circle-exclamation"></i> Critical — Severity 4</div>
+                    </div>
+                </div>
+                <div class="heuristic-body">
+                    <div class="heuristic-issue">
+                        <i class="fa-solid fa-triangle-exclamation" style="color:#ff6b6b;"></i>
+                        <div>
+                            <strong>Problem:</strong> Traditional filtering requires users to repeatedly select and apply brand preferences in every session. If a user wants to explore items outside their favorite brands, they are forced to go through multiple deep filter reset cycles. There is no simple, non-destructive way to temporarily bypass or edit the homepage curation rules.
+                        </div>
+                    </div>
+                    <div class="heuristic-fix">
+                        <i class="fa-solid fa-circle-check" style="color:#51cf66;"></i>
+                        <div>
+                            <strong>Redesign Fix:</strong> Upfront "Skip for now" link on the brand selection gate, dynamic filter chips that can be toggled on/off with one click, and a prominent "Reset Experience Flow" control to modify settings in seconds.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- H4: Consistency & Standards -->
+            <div class="heuristic-card heuristic-major">
+                <div class="heuristic-card-header">
+                    <div class="heuristic-num">H4</div>
+                    <div class="heuristic-meta">
+                        <div class="heuristic-title">Consistency &amp; Standards</div>
+                        <div class="heuristic-severity severity-badge-major"><i class="fa-solid fa-circle-exclamation"></i> Major — Severity 3</div>
+                    </div>
+                </div>
+                <div class="heuristic-body">
+                    <div class="heuristic-issue">
+                        <i class="fa-solid fa-triangle-exclamation" style="color:#ff9f40;"></i>
+                        <div>
+                            <strong>Problem:</strong> Myntra's standard homepage feed relies on static promotional grids and generic sales banners. When a user wants to browse specific brand items, they must search for them manually or navigate deep into category lists. This violates standard expectations for modern, personalized homepage feeds (e.g., Spotify, Netflix, YouTube).
+                        </div>
+                    </div>
+                    <div class="heuristic-fix">
+                        <i class="fa-solid fa-circle-check" style="color:#51cf66;"></i>
+                        <div>
+                            <strong>Redesign Fix:</strong> Replaced generic ad grids with a dynamic, personalized home feed that automatically organizes content based on chosen preferences, while maintaining Myntra's standard bottom navigation and search layouts.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- H5: Error Prevention -->
+            <div class="heuristic-card heuristic-critical">
+                <div class="heuristic-card-header">
+                    <div class="heuristic-num">H5</div>
+                    <div class="heuristic-meta">
+                        <div class="heuristic-title">Error Prevention</div>
+                        <div class="heuristic-severity severity-badge-critical"><i class="fa-solid fa-circle-exclamation"></i> Critical — Severity 4</div>
+                    </div>
+                </div>
+                <div class="heuristic-body">
+                    <div class="heuristic-issue">
+                        <i class="fa-solid fa-triangle-exclamation" style="color:#ff6b6b;"></i>
+                        <div>
+                            <strong>Problem:</strong> Traditional filtering can easily lead to "no results found" error states if users select mutually exclusive attributes (e.g., brands that don't offer certain categories). There is no prevention mechanism checking selection compatibility.
+                        </div>
+                    </div>
+                    <div class="heuristic-fix">
+                        <i class="fa-solid fa-circle-check" style="color:#51cf66;"></i>
+                        <div>
+                            <strong>Redesign Fix:</strong> Filter lists are dynamically populated and scoped to only show valid active intersections. Selected brand chips update listings on-the-fly to prevent empty states.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- H6: Recognition rather than recall -->
+            <div class="heuristic-card heuristic-major">
+                <div class="heuristic-card-header">
+                    <div class="heuristic-num">H6</div>
+                    <div class="heuristic-meta">
+                        <div class="heuristic-title">Recognition Rather Than Recall</div>
+                        <div class="heuristic-severity severity-badge-major"><i class="fa-solid fa-circle-exclamation"></i> Major — Severity 3</div>
+                    </div>
+                </div>
+                <div class="heuristic-body">
+                    <div class="heuristic-issue">
+                        <i class="fa-solid fa-triangle-exclamation" style="color:#ff9f40;"></i>
+                        <div>
+                            <strong>Problem:</strong> In the original app, to view products from favorite brands, users have to recall the exact brand names and type them into search bars, or scroll through an alphabetical list of hundreds of brands inside a filter drawer. This puts a heavy cognitive load on users.
+                        </div>
+                    </div>
+                    <div class="heuristic-fix">
+                        <i class="fa-solid fa-circle-check" style="color:#51cf66;"></i>
+                        <div>
+                            <strong>Redesign Fix:</strong> The onboarding page displays a visual grid of the most popular brand logos (Nike, Zara, H&M, Puma, Adidas). Users select their favorite brands visually by recognition rather than typing or scrolling through endless alphabetical lists.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- H8: Aesthetic & Minimalist Design -->
+            <div class="heuristic-card heuristic-major">
+                <div class="heuristic-card-header">
+                    <div class="heuristic-num">H8</div>
+                    <div class="heuristic-meta">
+                        <div class="heuristic-title">Aesthetic &amp; Minimalist Design</div>
+                        <div class="heuristic-severity severity-badge-major"><i class="fa-solid fa-circle-exclamation"></i> Major — Severity 3</div>
+                    </div>
+                </div>
+                <div class="heuristic-body">
+                    <div class="heuristic-issue">
+                        <i class="fa-solid fa-triangle-exclamation" style="color:#ff9f40;"></i>
+                        <div>
+                            <strong>Problem:</strong> The original homepage is heavily cluttered with massive advertisements, trending banners, flash sale cards, and generic deals. This visual noise causes severe decision fatigue and distracts users from finding products they actually want to buy.
+                        </div>
+                    </div>
+                    <div class="heuristic-fix">
+                        <i class="fa-solid fa-circle-check" style="color:#51cf66;"></i>
+                        <div>
+                            <strong>Redesign Fix:</strong> Cleans up the home feed by removing irrelevant banner advertisements. Replaces visual clutter with a structured personalized homepage containing focused banners, selected brand chips, and curated recommended products.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Heuristic Summary Score -->
+        <div class="heuristic-summary">
+            <div class="heuristic-summary-col">
+                <div class="heuristic-score-block">
+                    <div class="heuristic-score-number" style="color:#ff6b6b;">3</div>
+                    <div class="heuristic-score-label">Critical Issues<br><span>Severity 4</span></div>
+                </div>
+                <div class="heuristic-score-block">
+                    <div class="heuristic-score-number" style="color:#ff9f40;">3</div>
+                    <div class="heuristic-score-label">Major Issues<br><span>Severity 3</span></div>
+                </div>
+                <div class="heuristic-score-block">
+                    <div class="heuristic-score-number" style="color:#ffd43b;">0</div>
+                    <div class="heuristic-score-label">Minor Issues<br><span>Severity 2</span></div>
+                </div>
+            </div>
+            <div class="heuristic-summary-verdict">
+                <i class="fa-solid fa-clipboard-list" style="font-size: 32px; color: var(--color-primary); margin-bottom: 12px;"></i>
+                <h3>Evaluation Verdict</h3>
+                <p>The original Myntra mobile app scores <strong>low</strong> on account of search and feed-personalization usability. Visual clutter, manual filter repetition, and a lack of active status indicators directly cause the core UX problems this redesign addresses. All detected heuristic violations have been systematically resolved in the proposed redesign.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: IMPACT & CONCLUSION -->
+    <footer class="footer-case-study">
+        <div class="section-container text-center">
+            <span class="footer-tag">THE CONCLUSION</span>
+            <h2>Product Curation Impact</h2>
+            <p class="footer-desc">
+                By integrating a personalized choice block directly into onboarding, we transition the Myntra platform from a traditional static shopping catalog to a highly responsive, customized shopping concierge.
+            </p>
+            <p class="footer-subdesc">
+                Decreasing friction, capturing instant intent, and customizing feeds drives both immediate user retention and elevated sales conversions.
+            </p>
+            
+            <div class="footer-ctas">
+                <a href="#sandbox" class="btn-primary-glow">Play with Prototype Again</a>
+            </div>
+
+            <div class="footer-divider"></div>
+            
+            <div class="footer-credits">
+                <p>&copy; 2026 Myntra UI/UX App Redesign Case Study. Designed with ❤️ in Behance-Style.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Entry Point -->
+    <script src="app.js"></script>
+</body>
+</html>
